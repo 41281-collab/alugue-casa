@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.corpo-site {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.imagem-fundo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1000');
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.barra-topo {
+  position: absolute;
+  top: 50px;
+  width: 100%;
+  text-align: center;
+}
+
+.botao-voltar {
+  width: 45px;
+  height: 45px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid white;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.botao-voltar:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.1);
+}
+
+.texto-voltar {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.card-detalhes {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 40px 40px 0 0;
+  padding: 35px 25px;
+}
+
+.nome-apartamento {
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 35px;
+  margin-bottom: 5px;
+}
+
+.cidade {
+  font-size: 15px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.texto-descricao {
+  font-size: 12px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.grade-icones {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.btn-item {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.btn-item:hover {
+  transform: translateY(-5px);
+}
+
+.btn-item p {
+  font-size: 10px;
+  margin-top: 8px;
+}
+
+.bola-icone {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  position: relative;
+}
+
+.numero {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background: white;
+  color: black;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.area-compra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preco-grande {
+  display: block;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.tempo {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.botao-reservar {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao-reservar:hover {
+  background-color: #11999E;
+  color: white;
+  transform: scale(1.05);
+}
+
+@media (min-width: 700px) {
+  .card-detalhes {
+    max-width: 450px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 40px;
+    bottom: 20px;
+  }
+}
